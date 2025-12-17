@@ -1,0 +1,13 @@
+{
+  "functions": [
+    {
+      "id": "externalReferences",
+      "name": "External References",
+      "description": "Handles search and lookup for external references",
+      "path": "functions/externalReferences.js",
+      "entryFile": "functions/externalReferences.ts",
+      "accepts": ["resources.search", "resources.lookup", "graphql.resourcetype.mapping", "graphql.query"]
+    }
+  ]
+}
+
